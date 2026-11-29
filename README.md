@@ -14,7 +14,7 @@ B.Tech IT @ HBTU Kanpur | DSA Enthusiast | Machine Learning Learner
 
 - 🎓 B.Tech in Information Technology @ HBTU Kanpur
 - 🏆 AIR 1 in CUET UG 2024
-- 💻 Solved **1200+ DSA Problems**
+- 💻 Solved **1400+ DSA Problems**
 - 🌱 Currently Learning **Machine Learning**
 - 🚀 Interested in Software Development, AI & Competitive Programming
 - ⚡ Fun Fact: I love solving DSA problems more than sleeping 😄
